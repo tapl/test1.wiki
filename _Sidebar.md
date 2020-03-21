@@ -1,1 +1,1 @@
-kazkas
+kazka cia galima prirasyti
